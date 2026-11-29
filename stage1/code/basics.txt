@@ -1,3 +1,4 @@
 CPU runs program instructions.
+CPU is the brain of the computer.
 RAM is the random access memory used to transfer data to or from prosessing.
 SSD is permanent storage for saving data.
