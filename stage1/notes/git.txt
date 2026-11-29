@@ -1,0 +1,8 @@
+I have learned:
+1. setting up git and github.
+2. Three levels of git (1. Working folder, 2. Staging area, 3. Repositoy).
+3. git init at the root 
+4. git add for moving files from working folder to the staging area.
+5. git log --oneline.
+6. git commit -m "-" to add commits for repo
+7. git commit --ammend --no-edit, to edit unpushed files keeping the commit unchanged.
