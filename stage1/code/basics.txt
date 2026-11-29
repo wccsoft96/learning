@@ -1,3 +1,3 @@
-CPU is the central processing unit.
+CPU runs program instructions.
 RAM is the random access memory used to transfer data to or from prosessing.
 SSD is permanent storage for saving data.
